@@ -12,7 +12,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-copier copy --trust --defaults --vcs-ref v0.7.2 gh:buckmod/buck2-cpp-starter "$work/app"
+copier copy --trust --defaults --vcs-ref v0.7.3 gh:buckmod/buck2-cpp-starter "$work/app"
 cd "$work/app"
 mkdir -p vendor/nlohmann_json tests
 cp -R "$repo"/{.buckconfig,.buckconfig.d,BUCK,MODULE.bzl,tests} vendor/nlohmann_json/
